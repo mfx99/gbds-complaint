@@ -8,7 +8,7 @@
    Deployment Guide দেখুন বিস্তারিত নির্দেশনার জন্য।
    ------------------------------------------------------------------------- */
 const CONFIG = {
-  GAS_WEB_APP_URL: "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE",
+  GAS_WEB_APP_URL: "https://script.google.com/macros/s/AKfycbxOXYMirYdlVe5IVFXeRSskdXKzK88P6mDIg0p8FMzSn3ZHi1VXwNFkxZ0NhddJ1LAR/exec",
   MAX_FILE_SIZE_MB: 25,
   MAX_TOTAL_FILES: 5,
 };
